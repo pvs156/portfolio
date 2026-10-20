@@ -1,15 +1,11 @@
 import { useState } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import { contact, projects } from '../data/portfolio'
-import { useTypewriter } from '../hooks/useMedia'
 import { EASE } from '../lib/ease'
 
 const TAGS = ['AI Engineer', 'RAG', 'Agents', 'Production']
 
 const LINE_1 = ['I', 'build', 'AI', 'systems']
-
-const INTRO =
-  'The first working version is only the beginning. I work across retrieval, agent workflows, evaluations, and Python services—figuring out what breaks, why it breaks, and what it takes to make the system dependable.'
 const LINE_2 = ['beyond', 'the']
 
 function Word({ children, delay }: { children: string; delay: number }) {
@@ -29,12 +25,6 @@ function Word({ children, delay }: { children: string; delay: number }) {
 
 export default function Hero() {
   const reduce = useReducedMotion()
-  const { displayed, done } = useTypewriter(
-    INTRO,
-    22,
-    1300,
-    !!reduce
-  )
   const [copied, setCopied] = useState(false)
 
   const { scrollY } = useScroll()
@@ -123,26 +113,8 @@ export default function Hero() {
           </span>
         </h1>
 
-        <p className="sr-only">{INTRO}</p>
-        <p
-          aria-hidden="true"
-          className="mt-6 sm:mt-8 max-w-[36rem] text-[17px] sm:text-[19px] leading-[1.55] text-prose/80 grid"
-        >
-          {/* Invisible full text reserves the final height, so nothing below jumps while it types */}
-          <span className="invisible [grid-area:1/1]">{INTRO}</span>
-          <span className="[grid-area:1/1]">
-            {displayed}
-            {!done && (
-              <span
-                className="inline-block w-[2px] h-[1.05em] bg-accent align-[-0.15em] ml-[2px]"
-                style={{ animation: 'blink 1s step-end infinite' }}
-              />
-            )}
-          </span>
-        </p>
-
         <motion.div
-          className="mt-8 flex flex-wrap items-center gap-3"
+          className="mt-10 sm:mt-12 flex flex-wrap items-center gap-3"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.9, ease: EASE }}
