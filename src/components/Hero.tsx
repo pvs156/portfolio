@@ -123,16 +123,6 @@ export default function Hero() {
           </span>
         </h1>
 
-        <motion.p
-          aria-hidden="true"
-          className="font-mono text-[12px] sm:text-[13px] text-faint mt-6 sm:mt-8"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.6, duration: 0.8 }}
-        >
-          <span className="text-accent/80">{'//'}</span> every number here is from shipped work
-        </motion.p>
-
         <p className="sr-only">{INTRO}</p>
         <p
           aria-hidden="true"
