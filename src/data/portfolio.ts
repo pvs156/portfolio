@@ -1,5 +1,5 @@
-// Source of truth: https://venkatasaiprashanthpilla.framer.website/
-// Keep every claim here traceable to that page.
+// Source of truth: the current resume (public/files/resume.pdf).
+// Keep every claim here consistent with it.
 
 export interface ArchNode {
   id: string
@@ -90,10 +90,10 @@ export const projects: Project[] = [
       'A team of review agents that takes engineers from a spec to a reviewed implementation, and gets regression-tested in CI/CD like any other code.',
     role:
       'One of three engineers. I built the multi-agent review workflow, taught it to run on two different client AI stacks, and wired monitoring, testing, and regression evals into CI/CD.',
-    technologies: ['Python', 'LangGraph', 'MCP', 'Claude SDK', 'GitHub Copilot'],
+    technologies: ['Python', 'Bash', 'Claude SDK', 'MCP', 'GitHub Copilot'],
     metric: { value: '35%', label: 'shorter review cycles' },
     result:
-      'Across one client business unit with 3,000+ engineers. Wider rollout is in progress.',
+      'Across one client business unit with 3,000+ engineers. I also ran workshops there to help teams adopt it.',
     note: 'Client code is private; the public demo uses fictional data.',
     links: [
       { label: 'Read the case study', href: '/case-study.html', kind: 'case-study' },
@@ -105,7 +105,7 @@ export const projects: Project[] = [
         { id: 'spec', m: [25, 8], label: 'Specification', x: 8, y: 50, kind: 'input',
           detail: 'Everything starts with a written spec. It’s the contract every review gets checked against.' },
         { id: 'review', m: [50, 33], label: 'Multi-agent review', x: 34, y: 50, kind: 'agent',
-          detail: 'My part: agents that review the implementation against the spec, orchestrated with LangGraph, MCP, and the Claude SDK.' },
+          detail: 'My part: agents that review the implementation against the spec, built in Python and Bash with the Claude SDK and MCP.' },
         { id: 'stacks', m: [75, 8], label: '2 client AI stacks', x: 34, y: 14, kind: 'store',
           detail: 'One workflow, two different client AI stacks. No rewrite per client.' },
         { id: 'ci', m: [26, 60], label: 'CI/CD regression evals', x: 62, y: 50, kind: 'gate',
@@ -170,18 +170,18 @@ export const projects: Project[] = [
     year: '2026',
     type: 'Private company work',
     summary:
-      'Sales assistants with good manners: they cite their sources, respect permissions, and stop when a required lookup fails instead of making something up.',
-    role: 'I built the sales-assistant features and the governed MCP server underneath them.',
+      'GTM assistants with good manners: they cite their sources, respect permissions, and stop when a required lookup fails instead of making something up.',
+    role: 'I built the assistant features for GTM and delivery teams, and the governed MCP server underneath them.',
     technologies: ['Claude Code plugins', 'MCP', 'Python', 'AWS'],
-    metric: { value: '~50%', label: 'less time searching' },
+    metric: { value: '~50%', label: 'less proposal research' },
     result: 'With every answer showing where it came from.',
     featured: true,
     arch: {
       nodes: [
-        { id: 'user', m: [50, 7], label: 'Sales request', x: 8, y: 50, kind: 'input',
+        { id: 'user', m: [50, 7], label: 'GTM request', x: 8, y: 50, kind: 'input',
           detail: 'A seller asks a question without leaving the tools they already use.' },
         { id: 'assist', m: [25, 28], label: 'Assistant', x: 29, y: 50, kind: 'agent',
-          detail: 'Sales-assistant features, shipped as Claude Code plugins.' },
+          detail: 'Research, meeting debriefs, and proposal drafts, shipped as Claude Code plugins.' },
         { id: 'mcp', m: [50, 52], label: 'Governed MCP server', x: 52, y: 50, kind: 'gate',
           detail: 'Every lookup goes through a governed MCP server that checks permissions before it fetches anything.' },
         { id: 'src', m: [75, 28], label: 'Permitted sources', x: 52, y: 14, kind: 'store',
@@ -189,7 +189,7 @@ export const projects: Project[] = [
         { id: 'stop', m: [25, 85], label: 'Stop on failed lookup', x: 74, y: 86, kind: 'gate',
           detail: 'If a required lookup fails, the assistant stops. A confident wrong answer is worse than “I don’t know.”' },
         { id: 'ans', m: [75, 85], label: 'Cited answer', x: 91, y: 50, kind: 'output',
-          detail: 'Every answer shows where it came from. The result: about 50% less time spent searching.' },
+          detail: 'Every answer shows where it came from. The result: about 50% less proposal research effort.' },
       ],
       edges: [
         { from: 'user', to: 'assist' },
@@ -199,6 +199,19 @@ export const projects: Project[] = [
         { from: 'mcp', to: 'stop', dashed: true },
       ],
     },
+  },
+  {
+    id: 'casework',
+    title: 'Casework',
+    year: '2026',
+    type: 'Public build',
+    summary:
+      'A support desk run by agents. They check orders and payments against policy, argue about it, and then wait: every simulated refund needs a human to approve it.',
+    role: 'Designed and built.',
+    technologies: ['Python', 'LangGraph', 'MCP', 'TypeScript', 'Next.js'],
+    result: '206 backend tests and 58 interface tests passing',
+    links: [{ label: 'GitHub', href: 'https://github.com/pvs156/casework', kind: 'code' }],
+    featured: false,
   },
   {
     id: 'job-search-command',
@@ -249,8 +262,8 @@ export const experience: Role[] = [
     title: 'AI Engineer',
     dates: 'Jan 2026 — Present',
     description:
-      'I build multi-agent review, governed tool access, and a sales knowledge assistant. I spend most of my time on the unglamorous bits: permissions, validation, source trails, and human approval.',
-    stack: ['LangGraph', 'MCP', 'Claude SDK', 'Python', 'AWS'],
+      'I build multi-agent review, governed tool access, and a GTM knowledge assistant. I spend most of my time on the unglamorous bits: permissions, validation, source trails, and human approval.',
+    stack: ['Python', 'Bash', 'Claude SDK', 'MCP', 'AWS'],
   },
   {
     company: 'XSignOn Corporation',
@@ -266,15 +279,15 @@ export const experience: Role[] = [
     dates: 'Jan 2024 — May 2025',
     description:
       'Built a source-grounded library assistant that answered in under five seconds and cut manual retrieval time by about 60%. Every answer pointed back to where it came from.',
-    stack: ['RAG', 'Source grounding'],
+    stack: ['Python', 'LangGraph', 'RAG', 'FastAPI', 'PostgreSQL'],
   },
   {
     company: 'FIS',
     title: 'Software Engineer',
     dates: 'Jun 2022 — Aug 2023',
     description:
-      'Java and Spring Boot APIs for a banking platform handling 500,000+ transactions a month. Improved peak-load performance by about 25%, and learned that “works on my machine” isn’t proof.',
-    stack: ['Java', 'Spring Boot'],
+      'Python REST APIs for a commercial banking platform handling 500,000+ transactions a month at 99.9% uptime. Raised throughput by 20% and improved peak-load response times by about 25%, and learned that “works on my machine” isn’t proof.',
+    stack: ['Python', 'REST APIs'],
   },
 ]
 
@@ -315,8 +328,8 @@ export const skills: Skill[] = [
     blurb: 'Agents that work as a team, check each other, and still let a human have the final say.',
     evidence: ['Enterprise Agentic Framework', 'Job Search Command Center'] },
   { name: 'LangGraph', group: 'Agents',
-    blurb: 'The conductor behind the multi-agent review workflow.',
-    evidence: ['Enterprise Agentic Framework'] },
+    blurb: 'State, handoffs, and a pause for a human before anything irreversible.',
+    evidence: ['Casework', 'UNT library assistant'] },
   { name: 'Claude Agent SDK', group: 'Agents',
     blurb: 'Agents and evidence pipelines built on Claude.',
     evidence: ['Enterprise Agentic Framework', 'GroundedGate'] },
