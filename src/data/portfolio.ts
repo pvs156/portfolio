@@ -24,11 +24,11 @@ export interface Metric {
   label: string
 }
 
-/** Links render in order: case study and video first, code last. */
+/** Links render in order: case study, video and live demo first, code last. */
 export interface ProjectLink {
   label: string
   href: string
-  kind: 'case-study' | 'video' | 'code'
+  kind: 'case-study' | 'video' | 'demo' | 'code'
 }
 
 export interface Project {
@@ -210,7 +210,10 @@ export const projects: Project[] = [
     role: 'Designed and built.',
     technologies: ['Python', 'LangGraph', 'MCP', 'TypeScript', 'Next.js'],
     result: '206 backend tests and 58 interface tests passing',
-    links: [{ label: 'GitHub', href: 'https://github.com/pvs156/casework', kind: 'code' }],
+    links: [
+      { label: 'Try the demo', href: 'https://casework-theta.vercel.app', kind: 'demo' },
+      { label: 'GitHub', href: 'https://github.com/pvs156/casework', kind: 'code' },
+    ],
     featured: false,
   },
   {
