@@ -1,5 +1,5 @@
 // Enterprise Agentic Framework case study, moved from the Framer-hosted markdown
-// (framerusercontent.com/assets/WEXAAYmtCq1SlNjbAHNj8k4R0XQ.md). Text is unchanged.
+// (framerusercontent.com/assets/WEXAAYmtCq1SlNjbAHNj8k4R0XQ.md).
 
 export const caseStudy = {
   kicker: 'InRhythm · 2026 · Case study',
@@ -14,8 +14,8 @@ export const caseStudy = {
     {
       heading: 'Context',
       paragraphs: [
-        'At InRhythm, a technology and AI consulting firm, I work on a team of three engineers. We adapt a baseline agent framework to the environments of Mastercard and Fidelity Investments, two regulated financial-services clients. The work sits inside private client environments. The video uses fictional data and abstract diagrams; it does not show client code or screens.',
-        'The baseline turns a written specification into reviewed, checked code. One client runs it on the Claude SDK and the other on GitHub Copilot, because that is the approved infrastructure in its environment. I cannot say which client uses which stack. In both settings, LangGraph orchestrates the workflow and MCP connects it to client tools.',
+        'At InRhythm, a technology and AI consulting firm, I work on a team of three engineers. We adapt a baseline agent framework to the environments of two regulated financial-services clients. The work sits inside private client environments. The video uses fictional data and abstract diagrams; it does not show client code or screens.',
+        'The baseline turns a written specification into reviewed, checked code. One client runs it on the Claude SDK and the other on GitHub Copilot, because that is the approved infrastructure in its environment. I cannot say which client uses which stack. In both settings, Python and Bash run the workflow and MCP connects it to client tools.',
       ],
     },
     {
@@ -43,7 +43,7 @@ export const caseStudy = {
     {
       heading: 'Results and limits',
       paragraphs: [
-        'End-to-end review-cycle time fell by 35% for more than 3,000 engineers in one client business unit. That measurement is for one unit; the rollout is expanding across the organisation. I do not attribute the result to either named client, and I do not have a before-and-after time to publish here.',
+        'End-to-end review-cycle time fell by 35% for more than 3,000 engineers in one client business unit. That measurement is for one unit; the rollout is expanding across the organisation. I do not say which client it was, and I do not have a before-and-after time to publish here.',
       ],
     },
     {
@@ -53,5 +53,5 @@ export const caseStudy = {
       ],
     },
   ],
-  stack: ['Python', 'LangGraph', 'MCP', 'Claude SDK', 'GitHub Copilot', 'Docker', 'CI/CD with regression evaluations'],
+  stack: ['Python', 'Bash', 'Claude SDK', 'MCP', 'GitHub Copilot', 'Docker', 'CI/CD with regression evaluations'],
 }

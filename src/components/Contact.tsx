@@ -35,7 +35,7 @@ export default function Contact() {
             <span className="text-accent">you don&apos;t trust yet.</span>
           </>
         }
-        lede="I’m open to AI engineering roles, and always up for a good conversation about getting agents into production without crossing your fingers. Email is the fastest way to reach me. I reply."
+        lede="Happy to talk about getting agents into production without crossing your fingers. Email is the fastest way to reach me. I reply."
       />
 
       <motion.div
