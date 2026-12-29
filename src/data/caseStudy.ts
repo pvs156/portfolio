@@ -5,7 +5,7 @@ export const caseStudy = {
   kicker: 'InRhythm · 2026 · Case study',
   title: 'One agent framework, two enterprise AI stacks',
   oneLine:
-    'The end-to-end review cycle fell by 35% for more than 3,000 engineers in one client business unit, while required checks and a person remained in the release path.',
+    'The end-to-end review cycle fell by 35% in one client business unit of more than 3,000 engineers, while required checks and a person remained in the release path.',
   video: {
     src: '/media/agentic-framework.mp4',
     alt: 'An abstract specification splits into parallel agent tasks, passes through checks and human review, then shows the measured review-cycle result.',
@@ -43,13 +43,13 @@ export const caseStudy = {
     {
       heading: 'Results and limits',
       paragraphs: [
-        'End-to-end review-cycle time fell by 35% for more than 3,000 engineers in one client business unit. That measurement is for one unit; the rollout is expanding across the organisation. I do not say which client it was, and I do not have a before-and-after time to publish here.',
+        'End-to-end review-cycle time fell by 35% in one client business unit of more than 3,000 engineers. The figure covers that unit only; the rollout is expanding across the organisation. The client’s name and internal data stay private, so this page does not give before-and-after times.',
       ],
     },
     {
       heading: 'What I cannot show',
       paragraphs: [
-        'The code and client details are private. The accompanying video explains the workflow pattern with fictional data and abstract shapes.',
+        'The code and client details are private. The accompanying video explains the workflow pattern with fictional data and abstract shapes. In an interview I can walk through the design, the decisions and what went wrong, without client details.',
       ],
     },
   ],
