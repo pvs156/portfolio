@@ -209,7 +209,7 @@ export const projects: Project[] = [
       'A support desk run by agents. They check orders and payments against policy, argue about it, and then wait: every simulated refund needs a human to approve it.',
     role: 'Designed and built.',
     technologies: ['Python', 'LangGraph', 'MCP', 'TypeScript', 'Next.js'],
-    result: '206 backend tests and 58 interface tests passing',
+    result: '206 backend tests and 68 interface tests passing',
     links: [
       { label: 'Try the demo', href: 'https://casework-theta.vercel.app', kind: 'demo' },
       { label: 'GitHub', href: 'https://github.com/pvs156/casework', kind: 'code' },
